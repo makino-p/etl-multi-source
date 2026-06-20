@@ -84,6 +84,7 @@ pip install numpy pandas requests
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `master_posts.csv` | Generated output |
 | `master_products.csv` | Generated output |
 | `pipeline_summary.xlsx` | Generated output |
@@ -96,7 +97,7 @@ pip install numpy pandas requests
 
 - **Lines of code**: 215
 - **Functions**: 5
-- **Output files**: 5
+- **Output files**: 6
 
 ---
 
