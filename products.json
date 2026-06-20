@@ -1,0 +1,402 @@
+[
+  {
+    "product_id": 1,
+    "name": "Product 1",
+    "category": "Books",
+    "price_usd": 475.85,
+    "stock_qty": 72,
+    "supplier_id": 5
+  },
+  {
+    "product_id": 2,
+    "name": "Product 2",
+    "category": "Clothing",
+    "price_usd": 86.44,
+    "stock_qty": 75,
+    "supplier_id": 8
+  },
+  {
+    "product_id": 3,
+    "name": "Product 3",
+    "category": "Toys",
+    "price_usd": 304.55,
+    "stock_qty": 24,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 4,
+    "name": "Product 4",
+    "category": "Toys",
+    "price_usd": 485.26,
+    "stock_qty": 30,
+    "supplier_id": 6
+  },
+  {
+    "product_id": 5,
+    "name": "Product 5",
+    "category": "Clothing",
+    "price_usd": 99.09,
+    "stock_qty": 21,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 6,
+    "name": "Product 6",
+    "category": "Books",
+    "price_usd": 309.71,
+    "stock_qty": 89,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 7,
+    "name": "Product 7",
+    "category": "Home",
+    "price_usd": 309.81,
+    "stock_qty": 42,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 8,
+    "name": "Product 8",
+    "category": "Books",
+    "price_usd": 261.97,
+    "stock_qty": 64,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 9,
+    "name": "Product 9",
+    "category": "Home",
+    "price_usd": 431.37,
+    "stock_qty": 7,
+    "supplier_id": 5
+  },
+  {
+    "product_id": 10,
+    "name": "Product 10",
+    "category": "Electronics",
+    "price_usd": 41.88,
+    "stock_qty": 4,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 11,
+    "name": "Product 11",
+    "category": "Books",
+    "price_usd": 286.01,
+    "stock_qty": 9,
+    "supplier_id": 10
+  },
+  {
+    "product_id": 12,
+    "name": "Product 12",
+    "category": "Toys",
+    "price_usd": 123.14,
+    "stock_qty": 92,
+    "supplier_id": 7
+  },
+  {
+    "product_id": 13,
+    "name": "Product 13",
+    "category": "Books",
+    "price_usd": 252.64,
+    "stock_qty": 47,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 14,
+    "name": "Product 14",
+    "category": "Electronics",
+    "price_usd": 136.8,
+    "stock_qty": 4,
+    "supplier_id": 2
+  },
+  {
+    "product_id": 15,
+    "name": "Product 15",
+    "category": "Clothing",
+    "price_usd": 288.17,
+    "stock_qty": 93,
+    "supplier_id": 2
+  },
+  {
+    "product_id": 16,
+    "name": "Product 16",
+    "category": "Clothing",
+    "price_usd": 230.38,
+    "stock_qty": 74,
+    "supplier_id": 4
+  },
+  {
+    "product_id": 17,
+    "name": "Product 17",
+    "category": "Books",
+    "price_usd": 32.16,
+    "stock_qty": 40,
+    "supplier_id": 5
+  },
+  {
+    "product_id": 18,
+    "name": "Product 18",
+    "category": "Toys",
+    "price_usd": 142.96,
+    "stock_qty": 53,
+    "supplier_id": 8
+  },
+  {
+    "product_id": 19,
+    "name": "Product 19",
+    "category": "Clothing",
+    "price_usd": 482.98,
+    "stock_qty": 60,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 20,
+    "name": "Product 20",
+    "category": "Toys",
+    "price_usd": 403.08,
+    "stock_qty": 65,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 21,
+    "name": "Product 21",
+    "category": "Electronics",
+    "price_usd": 388.4,
+    "stock_qty": 8,
+    "supplier_id": 8
+  },
+  {
+    "product_id": 22,
+    "name": "Product 22",
+    "category": "Home",
+    "price_usd": 107.43,
+    "stock_qty": 8,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 23,
+    "name": "Product 23",
+    "category": "Home",
+    "price_usd": 387.92,
+    "stock_qty": 5,
+    "supplier_id": 10
+  },
+  {
+    "product_id": 24,
+    "name": "Product 24",
+    "category": "Clothing",
+    "price_usd": 66.78,
+    "stock_qty": 7,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 25,
+    "name": "Product 25",
+    "category": "Books",
+    "price_usd": 172.14,
+    "stock_qty": 48,
+    "supplier_id": 7
+  },
+  {
+    "product_id": 26,
+    "name": "Product 26",
+    "category": "Toys",
+    "price_usd": 367.51,
+    "stock_qty": 86,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 27,
+    "name": "Product 27",
+    "category": "Electronics",
+    "price_usd": 197.63,
+    "stock_qty": 47,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 28,
+    "name": "Product 28",
+    "category": "Electronics",
+    "price_usd": 363.65,
+    "stock_qty": 14,
+    "supplier_id": 7
+  },
+  {
+    "product_id": 29,
+    "name": "Product 29",
+    "category": "Home",
+    "price_usd": 266.14,
+    "stock_qty": 15,
+    "supplier_id": 10
+  },
+  {
+    "product_id": 30,
+    "name": "Product 30",
+    "category": "Clothing",
+    "price_usd": 225.27,
+    "stock_qty": 51,
+    "supplier_id": 7
+  },
+  {
+    "product_id": 31,
+    "name": "Product 31",
+    "category": "Electronics",
+    "price_usd": 164.03,
+    "stock_qty": 96,
+    "supplier_id": 4
+  },
+  {
+    "product_id": 32,
+    "name": "Product 32",
+    "category": "Toys",
+    "price_usd": 132.15,
+    "stock_qty": 15,
+    "supplier_id": 4
+  },
+  {
+    "product_id": 33,
+    "name": "Product 33",
+    "category": "Toys",
+    "price_usd": 47.72,
+    "stock_qty": 59,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 34,
+    "name": "Product 34",
+    "category": "Books",
+    "price_usd": 465.55,
+    "stock_qty": 45,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 35,
+    "name": "Product 35",
+    "category": "Toys",
+    "price_usd": 437.02,
+    "stock_qty": 28,
+    "supplier_id": 4
+  },
+  {
+    "product_id": 36,
+    "name": "Product 36",
+    "category": "Home",
+    "price_usd": 168.93,
+    "stock_qty": 92,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 37,
+    "name": "Product 37",
+    "category": "Electronics",
+    "price_usd": 143.34,
+    "stock_qty": 27,
+    "supplier_id": 9
+  },
+  {
+    "product_id": 38,
+    "name": "Product 38",
+    "category": "Books",
+    "price_usd": 182.76,
+    "stock_qty": 3,
+    "supplier_id": 7
+  },
+  {
+    "product_id": 39,
+    "name": "Product 39",
+    "category": "Home",
+    "price_usd": 214.53,
+    "stock_qty": 37,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 40,
+    "name": "Product 40",
+    "category": "Home",
+    "price_usd": 142.01,
+    "stock_qty": 24,
+    "supplier_id": 6
+  },
+  {
+    "product_id": 41,
+    "name": "Product 41",
+    "category": "Electronics",
+    "price_usd": 207.88,
+    "stock_qty": 62,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 42,
+    "name": "Product 42",
+    "category": "Clothing",
+    "price_usd": 481.6,
+    "stock_qty": 39,
+    "supplier_id": 2
+  },
+  {
+    "product_id": 43,
+    "name": "Product 43",
+    "category": "Home",
+    "price_usd": 157.43,
+    "stock_qty": 56,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 44,
+    "name": "Product 44",
+    "category": "Home",
+    "price_usd": 308.69,
+    "stock_qty": 2,
+    "supplier_id": 6
+  },
+  {
+    "product_id": 45,
+    "name": "Product 45",
+    "category": "Toys",
+    "price_usd": 179.08,
+    "stock_qty": 1,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 46,
+    "name": "Product 46",
+    "category": "Clothing",
+    "price_usd": 270.16,
+    "stock_qty": 90,
+    "supplier_id": 6
+  },
+  {
+    "product_id": 47,
+    "name": "Product 47",
+    "category": "Books",
+    "price_usd": 49.62,
+    "stock_qty": 56,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 48,
+    "name": "Product 48",
+    "category": "Toys",
+    "price_usd": 319.83,
+    "stock_qty": 70,
+    "supplier_id": 6
+  },
+  {
+    "product_id": 49,
+    "name": "Product 49",
+    "category": "Home",
+    "price_usd": 410.05,
+    "stock_qty": 16,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 50,
+    "name": "Product 50",
+    "category": "Electronics",
+    "price_usd": 167.18,
+    "stock_qty": 70,
+    "supplier_id": 3
+  }
+]

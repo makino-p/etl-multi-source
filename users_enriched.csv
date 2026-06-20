@@ -1,0 +1,11 @@
+user_id,department,country,annual_revenue_usd,contract_type,active
+1,HR,USA,106181.02,Full-time,True
+2,IT,UK,192607.15,Contractor,False
+3,Sales,Germany,159799.09,Part-time,True
+4,Marketing,France,139798.77,Full-time,True
+5,Finance,Canada,73402.8,Contractor,False
+6,IT,Australia,73399.18,Full-time,True
+7,Sales,USA,58712.54,Part-time,True
+8,HR,UK,179926.42,Full-time,False
+9,Marketing,Germany,140167.25,Contractor,True
+10,Finance,France,156210.89,Part-time,True
